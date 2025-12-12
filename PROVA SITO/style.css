@@ -1,0 +1,185 @@
+/* Global background (setta l'immagine nella root) */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #eee;
+  background: url("homepage-luminos.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Header + Nav */
+header {
+  background: rgba(34, 34, 34, 0.8);
+  backdrop-filter: blur(6px);
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.8em;
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #eee;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a:hover, nav a.active {
+  color: #111;
+  background: #00f0ff;
+}
+
+/* Hero */
+.hero {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin: 35px auto;
+  width: min(1000px, 90%);
+}
+
+.hero-compact {
+  padding: 35px 20px;
+}
+
+.glow {
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin: 8px 0;
+}
+
+/* Buttons */
+.btn-primary, button {
+  background: #00f0ff;
+  border: none;
+  padding: 10px 16px;
+  color: #111;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.2s ease;
+}
+
+.btn-primary:hover, button:hover {
+  background: #00c0cc;
+  transform: translateY(-1px);
+}
+
+/* Store grid */
+.store-grid {
+  width: min(1100px, 92%);
+  margin: 20px auto 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.store-card {
+  background: rgba(26, 26, 26, 0.75);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  border-radius: 12px;
+  padding: 18px;
+  position: relative;
+}
+
+.store-card h3 {
+  margin-top: 0;
+  color: #00f0ff;
+}
+
+.store-card ul {
+  padding-left: 18px;
+  margin: 10px 0 16px;
+}
+
+.price {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.featured {
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.25);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #00f0ff;
+  color: #111;
+  font-weight: bold;
+  font-size: 0.8em;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+/* Info box */
+.info-box {
+  width: min(1000px, 90%);
+  margin: 0 auto 50px;
+  padding: 14px 18px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+/* Forum */
+.new-post, .posts {
+  width: min(1000px, 90%);
+  margin: 20px auto;
+  background: rgba(26, 26, 26, 0.75);
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.new-post h3, .posts h3 {
+  margin-top: 0;
+  color: #00f0ff;
+}
+
+.new-post input, .new-post textarea {
+  width: 100%;
+  background: #111;
+  color: #eee;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.post {
+  border-top: 1px solid #333;
+  padding: 12px 0;
+}
+
+.post h4 {
+  margin: 0 0 6px;
+  color: #00f0ff;
+}
+
+.hint {
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 10px;
+  background: rgba(34, 34, 34, 0.8);
+  border-top: 1px solid rgba(0, 240, 255, 0.2);
+}

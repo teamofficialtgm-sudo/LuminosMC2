@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>LuminosMC - Forum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">LuminosMC</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="store.html">Store</a>
+      <a href="forum.html" class="active">Forum</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <h2><span class="glow">Forum della community</span></h2>
+      <p>💬 Condividi idee, reporta bug e proponi eventi Lifesteal.</p>
+    </section>
+
+    <section class="new-post">
+      <h3>Crea un nuovo post</h3>
+      <form id="postForm">
+        <input type="text" id="postTitle" placeholder="Titolo del post" required>
+        <textarea id="postBody" placeholder="Scrivi qui il contenuto..." required></textarea>
+        <button type="submit" class="btn-primary">Pubblica</button>
+      </form>
+      <p class="hint">Nota: questa è una demo client-side. I post non si salvano su server.</p>
+    </section>
+
+    <section class="posts" id="postsList">
+      <h3>Discussioni recenti</h3>
+
+      <article class="post">
+        <h4>[Guida] Come proteggere i cuori nella Lifesteal</h4>
+        <p>Condividiamo strategie per non perdere cuori: teamplay, kit smart e ritirata strategica.</p>
+        <small>Autore: Admin</small>
+      </article>
+
+      <article class="post">
+        <h4>Proposte eventi del weekend</h4>
+        <p>Mini-tornei, caccia al tesoro, e drop party: dite la vostra!</p>
+        <small>Autore: Player123</small>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 LuminosMC - Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    // Demo: aggiunge post in pagina (non persistente)
+    const form = document.getElementById('postForm');
+    const posts = document.getElementById('postsList');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('postTitle').value.trim();
+      const body = document.getElementById('postBody').value.trim();
+      if (!title || !body) return;
+
+      const article = document.createElement('article');
+      article.className = 'post';
+      article.innerHTML = `
+        <h4>${title}</h4>
+        <p>${body}</p>
+        <small>Autore: Tu</small>
+      `;
+      posts.appendChild(article);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
